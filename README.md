@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36261927/README.md)
 # Cultivo - Smart Greenhouse Automation System
 
 Cultivo is a high-fidelity, production-grade greenhouse automated monitoring and alerting system. Designed with a premium light editorial landing page and a hybrid AeuxGlobal-style dashboard (dark-green sidebar with soft-white card workspace), Cultivo integrates real-time telemetry, machine learning forecasting, and automated environmental loop controls with cloud alerts.
